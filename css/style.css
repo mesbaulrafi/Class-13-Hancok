@@ -1,0 +1,918 @@
+/* All common css Start */
+* {
+  margin: 0;
+  padding: 0;
+}
+a {
+  text-decoration: none;
+  display: inline-block;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+  padding: 0;
+}
+ul,
+ol {
+  list-style-type: none;
+}
+.contenar {
+  width: 1200px;
+  margin: 0 auto;
+}
+/* All common css End  */
+
+/* Header Part Start  */
+#hedarPart {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 25px 0;
+}
+.headerFlex {
+  display: flex;
+  align-items: center;
+}
+.logo {
+  width: 15%;
+}
+.menu {
+  width: 55%;
+  color: #ddd;
+  font-size: 16px;
+  font-weight: 400px;
+  font-family: "Oswald", sans-serif;
+  height: 25px;
+}
+
+.surch {
+  width: 30%;
+  color: #ddd;
+  font-size: 16px;
+  font-weight: 400px;
+  font-family: "Oswald", sans-serif;
+  text-align: right;
+}
+.menu ul {
+  display: flex;
+}
+.menu ul li a {
+  color: #fff;
+  padding: 0 17px;
+}
+.menu ul li a:hover {
+  color: #ff4655;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.4s ease;
+}
+.surch a {
+  padding: 0 5px;
+  color: #fff;
+}
+.surch a:hover {
+  color: #ff4655;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.4s ease;
+}
+
+/* Header Part End  */
+
+/* Benar Part Start  */
+#benarPart {
+  padding-top: 330px;
+  padding-bottom: 100px;
+  background: url(../images/banner\ 2.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.benarText {
+  color: #ddd;
+  font-family: "Oswald", sans-serif;
+}
+.benarText h3 {
+  font-size: 27px;
+  font-weight: 400;
+  color: #ddd;
+}
+.benarText h1 {
+  font-size: 60px;
+  font-weight: 600;
+  color: #ddd;
+  padding-top: 30px;
+  padding-bottom: 20px;
+  position: relative;
+  display: inline-block;
+}
+.benarText h1 {
+  font-size: 60px;
+  font-weight: 600;
+  color: #ddd;
+  padding-top: 30px;
+  padding-bottom: 20px;
+  position: relative;
+  display: inline-block;
+}
+
+.benarText h1::after {
+  position: absolute;
+  bottom: 38px;
+  right: -115px;
+  background: #ddd;
+  content: "";
+  width: 90px;
+  height: 4px;
+}
+
+.benarText p {
+  font-size: 16px;
+  font-weight: 400;
+  color: #ddd;
+  line-height: 24px;
+  width: 520px;
+  padding-bottom: 45px;
+}
+.benarText a {
+  padding: 20px 25px;
+  background: #fff;
+  color: #000;
+}
+.benarText a:hover {
+  background: #f15462;
+  cursor: pointer;
+  transition: 0.4s ease-in-out;
+  box-shadow: 0px 0px 20px 6px #de5561;
+}
+.icon {
+  padding-top: 300px;
+}
+.icon a {
+  color: #000;
+  background: #d9d9d9;
+  font-size: 20px;
+  text-align: center;
+  padding: 10px 10px;
+  margin: 45px 5px;
+  font-weight: 800;
+  border-radius: 50%;
+}
+.icon a:hover {
+  color: #fff;
+  transition: 0.4s ease-in-out;
+  box-shadow: 0px 0px 20px 6px #de5561;
+}
+.fa-brands {
+  font-size: 27px;
+}
+/* Benar Part End  */
+
+/* bodyPart Part Start  */
+#bodyPart_1 {
+  padding-top: 40px;
+  padding-bottom: 85px;
+  background: #121212;
+}
+.hTex h3 {
+  font-size: 38px;
+  font-weight: 600;
+  color: #fff;
+  font-family: "Oswald", sans-serif;
+  padding-bottom: 115px;
+  position: relative;
+  width: 518px;
+  display: inline-block;
+}
+.hTex h3::after {
+  position: absolute;
+  top: 100px;
+  left: 200px;
+  background: #ff4655;
+  content: "";
+  width: 120px;
+  height: 3px;
+}
+.body_1Flex_1 {
+  display: flex;
+}
+.body_1Text {
+  color: #fff;
+  font-family: "Oswald", sans-serif;
+  padding-left: 80px;
+}
+.body_1Text h3 {
+  font-size: 27px;
+  font-weight: 600;
+}
+.body_1Text ul li {
+  font-size: 18px;
+  font-weight: 400;
+  padding: 5px 0;
+  font-family: "Barlow Condensed", sans-serif !important;
+}
+.body_1Text ul li i {
+  color: #ff4655;
+}
+.body_1Text p {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 27px;
+}
+.body_1Text a {
+  font-size: 16px;
+  font-weight: 400;
+  background: #212121;
+  color: #fff;
+  padding: 25px 20px;
+  margin-top: 30px;
+}
+.body_1Text a:hover {
+  color: #ff4655;
+  transition: 0.4s ease-in-out;
+  box-shadow: 0px 0px 20px 6px #de5561;
+}
+.body_1Flex_2 {
+  display: flex;
+}
+.scor {
+  padding: 25px 20px;
+  background: #212121;
+  margin: 50px 5px;
+  text-align: center;
+  width: 22%;
+  justify-content: space-between;
+  border-bottom-left-radius: 40px;
+  border-top-right-radius: 40px;
+}
+.scor:hover {
+  transition: 0.4s ease-in-out;
+  box-shadow: 0px 0px 20px 6px #de5561;
+}
+.scor h3 {
+  color: #fff;
+  font-size: 60px;
+  font-weight: 700;
+  font-family: "Barlow Condensed", sans-serif;
+  display: inline-block;
+}
+
+.scor p {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 300;
+  font-family: "Oswald", sans-serif;
+}
+
+/* Body_2  */
+#bodyPart_2 {
+  padding-top: 100px;
+  padding-bottom: 90px;
+  background: #191919;
+}
+.body_2Flex {
+  display: flex;
+}
+.photoTwo h3 {
+  font-size: 38px;
+  font-weight: 600;
+  font-family: "Barlow Condensed", sans-serif;
+  color: #fff;
+  text-align: right;
+  width: 450px;
+  padding-bottom: 80px;
+  position: relative;
+  top: 0;
+  right: -150px;
+}
+.photoTwo h3::after {
+  position: absolute;
+  top: 80px;
+  left: 230px;
+  background: #ff4655;
+  content: "";
+  width: 105px;
+  height: 4px;
+}
+.photoTwo {
+  position: relative;
+}
+.photoTwo a .fa-circle-chevron-right {
+  color: #fff;
+  display: block;
+  font-size: 35px;
+  position: absolute;
+  bottom: 99px;
+  right: 40px;
+}
+.photoTwo a .fa-circle-chevron-right:hover {
+  transition: 0.2s ease-in-out;
+  color: #ff4655;
+}
+.photoTwo a .fa-circle-chevron-left:hover {
+  transition: 0.2s ease-in-out;
+  color: #ff4655;
+}
+.photoTwo a .fa-circle-chevron-left {
+  color: #fff;
+  display: block;
+  font-size: 35px;
+  position: absolute;
+  bottom: 40px;
+  right: 40px;
+}
+
+/* Body_3 */
+
+#bodyPart_3 {
+  padding: 90px 0;
+  background: #121212;
+}
+.body3_Flex {
+  display: flex;
+  justify-content: space-between;
+}
+.body3_Flex_1 img {
+  width: 385px;
+}
+.body3_Flex_1 img:hover {
+  color: #ff4655;
+  cursor: pointer;
+  transition: 0.4s ease-in-out;
+  box-shadow: 0px 0px 20px 6px #de5561;
+}
+.middilImg {
+  padding: 0 10px;
+}
+.body3_Flex_1 h3 {
+  font-size: 38px;
+  font-weight: 600;
+  font-family: "Oswald", sans-serif;
+  color: #fff;
+  padding-bottom: 70px;
+  width: 445px;
+  position: relative;
+}
+.body3_Flex_1 h3::after {
+  position: absolute;
+  top: 98px;
+  left: 149px;
+  background: #ff4655;
+  content: "";
+  width: 125px;
+  height: 4px;
+}
+.body3_Flex_1 h4 {
+  font-style: 25px;
+  font-weight: 500;
+  color: #fff;
+  padding: 55px 0;
+  text-align: center;
+  letter-spacing: 5px;
+}
+.temFlex1 {
+  display: flex;
+}
+.tem_1 {
+  background: #212121;
+  width: 400px;
+  padding: 10px;
+  clip-path: polygon(0 0, 100% 0%, 80% 100%, 0 100%);
+  margin-left: 50px;
+  margin-bottom: 60px;
+  position: relative;
+}
+.tem_2 {
+  background: #212121;
+  width: 400px;
+  padding: 10px;
+  clip-path: polygon(0 0, 100% 0%, 100% 100%, 20% 100%);
+  text-align: right;
+  margin-left: 50px;
+  margin-bottom: 60px;
+  position: relative;
+}
+.time {
+  font-size: 40px;
+  font-weight: 500;
+  padding: 40px 80px;
+  color: #fff;
+}
+.tem_1 p {
+  font-size: 32px;
+  font-weight: 500;
+  color: #fff;
+  font-family: "Barlow Condensed", sans-serif;
+  position: absolute;
+  top: 35px;
+  right: 80px;
+}
+.tem_2 p {
+  font-size: 32px;
+  font-weight: 500;
+  color: #fff;
+  font-family: "Barlow Condensed", sans-serif;
+  position: absolute;
+  top: 35px;
+  left: 80px;
+}
+
+/* Body_4 */
+#bodyPart_4 {
+  padding-top: 90px;
+  padding-bottom: 30px;
+  background: #191919;
+}
+.b4tex h3 {
+  font-size: 38px;
+  font-weight: 600;
+  color: #fff;
+  font-family: "Barlow Condensed", sans-serif;
+  text-align: right;
+  width: 449px;
+  top: 0;
+  right: -745px;
+  margin-bottom: 45px;
+  position: relative;
+}
+.b4tex h3::after {
+  position: absolute;
+  top: 80px;
+  right: 80px;
+  background: #ff4655;
+  content: "";
+  height: 4px;
+  width: 105px;
+}
+.b4tex h4 {
+  font-size: 20px;
+  font-weight: 500;
+  color: #fff;
+  font-family: "Barlow Condensed", sans-serif;
+  margin-top: 60px;
+}
+.body4Flex_1 {
+  display: flex;
+  justify-content: space-between;
+}
+.body4Flex_1 img {
+  width: 293px;
+}
+.body4Flex_1 ul {
+  display: flex;
+  padding-top: 25px;
+}
+
+.b4Img h4 {
+  font-size: 22px;
+  font-weight: 500;
+  color: #fff;
+  font-family: "Barlow Condensed", sans-serif;
+}
+.b4Img h5 {
+  font-size: 16px;
+  font-weight: 400;
+  color: #666666;
+  font-family: "Barlow Condensed", sans-serif;
+}
+.b4Img img:hover {
+  color: #ff4655;
+  cursor: pointer;
+  transition: 0.4s ease;
+  box-shadow: 2px 3px 25px 8px #ff4655;
+}
+
+.b4L1 {
+  font-size: 14px;
+  font-weight: 400;
+  color: #fff;
+  background: #ff4655;
+}
+.b4L2 {
+  font-size: 16px;
+  font-weight: 400;
+  color: #666666;
+  padding: 0 10px;
+}
+.b4L3 {
+  font-size: 16px;
+  font-weight: 400;
+  color: #fff;
+}
+
+.contenatTwo {
+  margin-top: 35px;
+  padding: 40px 40px;
+  background: #212121;
+}
+.contenar_2Flex {
+  display: flex;
+}
+.conTex {
+  width: 595px;
+}
+.conTex h4 {
+  font-size: 16px;
+  font-weight: 400;
+  color: #ff4655;
+  font-family: "Oswald", sans-serif;
+}
+.conTex h3 {
+  font-size: 38px;
+  font-weight: 600;
+  color: #fff;
+  font-family: "Barlow Condensed", sans-serif;
+  padding: 30px 0;
+}
+.conTex p {
+  font-size: 16px;
+  font-weight: 600;
+  color: #666666;
+  font-family: "Oswald", sans-serif;
+}
+.conTex a {
+  font-size: 16px;
+  font-weight: 400;
+  background: #121212;
+  color: #fff;
+  font-family: "Oswald", sans-serif;
+  padding: 16px 25px;
+  margin-top: 25px;
+}
+.conTex a:hover {
+  color: #ff4655;
+  cursor: pointer;
+  box-shadow: 2px 3px 25px 8px #ff4655;
+  transition: 0.4s ease-in-out;
+}
+.conImgs:hover {
+  transition: 0.4s ease-in-out;
+  box-shadow: 0px 0px 20px 6px #de5561;
+}
+
+/* BodyPart_5 */
+#product {
+  padding: 80px 0;
+  background: #121212;
+}
+
+.pdFlex {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+.pdText h3 {
+  font-size: 38px;
+  font-weight: 600;
+  color: #fff;
+  font-family: "Oswald", sans-serif;
+  width: 445px;
+  padding-bottom: 100px;
+  position: relative;
+}
+.pdText h3::after {
+  position: absolute;
+  top: 100px;
+  left: 200px;
+  background: #ff4655;
+  content: "";
+  width: 120px;
+  height: 3px;
+}
+
+.pdFlex img {
+  width: 24%;
+  height: 400px;
+}
+.pdFlex img:hover {
+  cursor: pointer;
+  box-shadow: 2px 3px 25px 8px #ff4655;
+  transition: 0.4s ease-in-out;
+}
+.pdFlex a .fa-circle-chevron-left {
+  position: absolute;
+  top: 200px;
+  left: -8px;
+  color: #fff;
+  font-size: 30px;
+}
+.pdFlex a .fa-circle-chevron-right {
+  position: absolute;
+  top: 200px;
+  right: -8px;
+  color: #fff;
+  font-size: 30px;
+}
+.pdFlex a .fa-circle-chevron-left:hover {
+  color: #ff4655;
+  transition: 0.2s ease-in-out;
+}
+.pdFlex a .fa-circle-chevron-right:hover {
+  color: #ff4655;
+  transition: 0.2s ease-in-out;
+}
+/* BodyPart_6 */
+#teamPart {
+  padding-top: 85px;
+  padding-bottom: 65px;
+  background: #191919;
+}
+.team1Flex {
+  display: flex;
+  justify-content: space-between;
+}
+.teamText h3 {
+  font-size: 38px;
+  font-weight: 600;
+  font-family: "Barlow Condensed", sans-serif;
+  color: #fff;
+  text-align: right;
+  padding-bottom: 55px;
+  padding-left: 780px;
+  position: relative;
+}
+.teamText h3::after {
+  position: absolute;
+  top: 80px;
+  right: 80px;
+  background: #ff4655;
+  content: "";
+  height: 4px;
+  width: 105px;
+}
+.team2Flex {
+  display: flex;
+  justify-content: space-between;
+}
+.team1Flex img {
+  width: 49%;
+  margin-bottom: 28px;
+}
+.team2Flex img {
+  width: 49%;
+}
+.team1Flex img:hover {
+  transition: 0.4s ease-in-out;
+  box-shadow: 0px 0px 20px 6px #de5561;
+}
+.team2Flex img:hover {
+  transition: 0.5s ease;
+  box-shadow: 0px 0px 20px 6px #de5561;
+}
+/* bodyPart Part End  */
+
+/* About Part Start  */
+#aboutPart {
+  padding-top: 50px;
+  padding-bottom: 60px;
+  background: #121212;
+}
+.textAbout12 {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 40px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid #666666;
+}
+.textAbout34 {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 40px;
+  position: relative;
+}
+.textAbout34::after {
+  position: absolute;
+  top: -149px;
+  right: 620px;
+  content: "";
+  background: #666666;
+  height: 355px;
+  width: 1px;
+}
+.aboutText_1 h2 {
+  font-size: 38px;
+  font-weight: 600;
+  font-family: "Barlow Condensed", sans-serif;
+  color: #fff;
+  letter-spacing: 5px;
+  margin-bottom: 70px;
+  width: 530px;
+  position: relative;
+}
+.aboutText_1 h2::after {
+  position: absolute;
+  top: 81px;
+  right: 13px;
+  background: #ff4655;
+  content: "";
+  width: 125px;
+  height: 3px;
+}
+.one h2 {
+  display: inline-block;
+  padding: 10px 25px;
+  font-size: 38px;
+  font-weight: 600;
+  font-family: "Barlow Condensed", sans-serif;
+  color: white;
+  background: #ff4655;
+  position: relative;
+  top: 33px;
+}
+.one h3 {
+  display: inline-block;
+  font-size: 22px;
+  font-weight: 500;
+  font-family: "Barlow Condensed", sans-serif;
+  color: #fff;
+  padding-left: 40px;
+}
+.one p {
+  display: inline-block;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Oswald", sans-serif;
+  color: #666666;
+  line-height: 24px;
+  padding-left: 105px;
+  padding-right: 100px;
+  width: 426px;
+}
+/* About Part End  */
+
+/* Middle Part Start  */
+
+.contenarMiddle {
+  display: flex;
+  padding: 40px 30px;
+  background: #ff4655;
+  position: relative;
+  top: 140px;
+  left: 0;
+}
+.contenarMiddle h3 {
+  font-size: 40px;
+  font-weight: 600;
+  color: #fff;
+  width: 725px;
+  font-family: "Barlow Condensed", sans-serif;
+  text-transform: capitalize;
+}
+.middleBtn .email {
+  font-size: 17px;
+  font-weight: 500;
+  font-family: "Barlow Condensed", sans-serif;
+  text-transform: capitalize;
+  color: #666666;
+  background: #fff;
+  padding: 15px 100px 15px 20px;
+  border: none;
+  border-radius: 30px;
+}
+.middleBtn .submit {
+  font-size: 18px;
+  font-weight: 500;
+  font-family: "Barlow Condensed", sans-serif;
+  text-transform: uppercase;
+  color: #ffffff;
+  background: #191919;
+  cursor: pointer;
+  letter-spacing: 3px;
+  padding: 15px 25px;
+  border: none;
+  border-radius: 30px;
+  position: relative;
+  top: 0;
+  right: 70px;
+}
+.middleBtn .submit:hover {
+  color: #ff4655;
+}
+input {
+  outline: none;
+}
+/* Middle Part End  */
+
+/* Footer Part Start  */
+#footerPart {
+  padding: 110px 0;
+  background: #191919;
+}
+.footerFlex {
+  display: flex;
+}
+.footerLogo p {
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Oswald", sans-serif;
+  color: #666666;
+  width: 420px;
+  padding-top: 35px;
+}
+.footerIcon a {
+  color: #fff;
+  background: #666666;
+  font-size: 20px;
+  text-align: center;
+  padding: 10px 10px;
+  margin: 45px 5px;
+  font-weight: 800;
+  border-radius: 50%;
+}
+.footerIcon a:hover {
+  background: #ff4655;
+  transition: 0.4s ease-in-out;
+  box-shadow: 0px 0px 20px 6px #de5561;
+}
+.fa-brands {
+  font-size: 27px;
+}
+.logoGalary {
+  display: flex;
+}
+.ulLinks {
+  margin-right: 140px;
+  margin-left: 50px;
+}
+.ulLinks h4 {
+  font-size: 25px;
+  font-weight: 600;
+  color: #fff;
+  font-family: "Barlow Condensed", sans-serif;
+}
+.ulLinks li a {
+  color: #666666;
+  padding-top: 40px;
+}
+.ulLinks li a:hover {
+  color: #ff4655;
+  transition: 0.4s ease-in-out;
+}
+.ulTeams {
+  margin-right: 110px;
+}
+.ulTeams h4 {
+  font-size: 25px;
+  font-weight: 600;
+  color: #fff;
+  font-family: "Barlow Condensed", sans-serif;
+}
+.ulTeams li a {
+  color: #666666;
+  padding-top: 40px;
+}
+.ulTeams li a:hover {
+  color: #ff4655;
+  transition: 0.4s ease-in-out;
+}
+.galary h4 {
+  font-size: 25px;
+  font-weight: 600;
+  color: #fff;
+  padding-bottom: 30px;
+  font-family: "Barlow Condensed", sans-serif;
+}
+/* Footer Part End  */
+/* Footer Text Start */
+#footerTextPart {
+  padding: 30px 0;
+  background: #191919;
+}
+.ftFlex {
+  
+  display: flex;
+  position: relative;
+  top: 0;
+  left: 400px;
+  
+}
+.ftFlex p {
+  font-size: 16px;
+  font-weight: 400;
+  color: #fff;
+  font-family: "Barlow Condensed", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding-right: 10px;
+  
+}
+.ftFlex h4 {
+  font-size: 18px;
+  font-weight: 500;
+  color: #ff4655;
+  font-family: "Barlow Condensed", sans-serif;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.broder {
+    background: #121212;
+    border-top: 1px solid #666666;
+    width: 1200px;
+}
+/* Footer Text End */
